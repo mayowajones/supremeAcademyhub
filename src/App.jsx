@@ -5,7 +5,7 @@ import Footer from './components/Footer';
 
 function App() {
   const appStyle = {
-    background: 'linear-gradient(180deg, #0f172a 0%, #1e293b 100%)',
+    background: 'linear-gradient(180deg, #07111f 0%, #0b1728 28%, #111827 100%)',
   };
 
   return (

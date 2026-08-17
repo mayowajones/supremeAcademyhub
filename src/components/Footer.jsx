@@ -10,13 +10,12 @@ function Footer() {
           {/* Brand */}
           <div>
             <h1 className="text-2xl font-bold text-white mb-4">
-              Supremetech Solution
+              APPCORE
             </h1>
 
-            <p className="text-gray-300 leading-7">
-              Professional online tutor platform helping students learn
-              web development, cybersecurity, UI/UX, backend engineering,
-              and digital technology skills.
+            <p className="text-orange-300 leading-7">
+              Professional online learning platform helping students grow in
+              software development, digital design, and future-ready tech skills.
             </p>
           </div>
 
@@ -26,12 +25,12 @@ function Footer() {
               Quick Links
             </h2>
 
-            <ul className="space-y-3 text-gray-300">
+            <ol className="space-y-3 text-light bg-orange-200-300">
               <li><a href="/">Home</a></li>
               <li><a href="/courses">Courses</a></li>
               <li><a href="/apply">Apply</a></li>
               <li><a href="/contact">Contact</a></li>
-            </ul>
+            </ol>
           </div>
 
           {/* Socials */}
@@ -49,8 +48,8 @@ function Footer() {
           </div>
         </div>
 
-        <div className="border-t border-gray-700 mt-10 pt-6 text-center text-gray-400">
-          © 2026 Supremetech Solution. All Rights Reserved.
+        <div className="border-t border-lightorange-700 mt-10 pt-6 text-center text-gray-400">
+          © 2026 APPCORE. All Rights Reserved.
         </div>
       </div>
     </footer>
